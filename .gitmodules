@@ -1,0 +1,9 @@
+[submodule "modules/core"]
+	path = modules/core
+	url = https://github.com/RobertoAran/FoodModKC2MP-core.git
+[submodule "modules/food"]
+	path = modules/food
+	url = https://github.com/RobertoAran/FoodModKC2MP-foods.git
+[submodule "modules/banquets"]
+	path = modules/banquets
+	url = https://github.com/RobertoAran/FoodModKC2MP-banquets.git
